@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Feeders PR Analysis Dashboard — Real-time social media comment monitoring and analysis.">
+  <title>Feeders — PR Analysis Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- ═══ Sidebar ═══ -->
+    <aside class="sidebar">
+      <img src="logo_feeders.png" alt="Feeders Logo" class="sidebar__logo">
+
+      <ul class="sidebar__nav">
+        <li><a href="#" class="active"><span class="icon">📊</span> Dashboard</a></li>
+        <li><a href="#"><span class="icon">💬</span> Komentarze</a></li>
+        <li><a href="#"><span class="icon">📈</span> Analiza AI</a></li>
+        <li><a href="report.html"><span class="icon">📋</span> Raporty</a></li>
+        <li><a href="#"><span class="icon">⚙️</span> Ustawienia</a></li>
+      </ul>
+
+      <div class="sidebar__footer">
+        <p>Feeders Dashboard v1.0</p>
+        <p>© 2026 Feeders</p>
+      </div>
+    </aside>
+
+    <!-- ═══ Main Content ═══ -->
+    <main class="main">
+
+      <!-- Header -->
+      <header class="header">
+        <div class="header__title">
+          <h1>PR Analysis Dashboard</h1>
+          <h2>Komentarze Live</h2>
+        </div>
+        <div class="header__actions">
+          <div class="live-indicator">
+            <span class="live-dot"></span>
+            LIVE
+          </div>
+          <div class="search">
+            <span class="search__icon">🔍</span>
+            <input type="text" id="search-input" class="search__input" placeholder="Szukaj komentarzy...">
+          </div>
+          <a href="report.html" class="btn btn--primary">📄 Generuj Raport</a>
+        </div>
+      </header>
+
+      <!-- Stats Grid -->
+      <section class="stats">
+        <div class="stat-card">
+          <div class="stat-card__icon stat-card__icon--fb">📘</div>
+          <div class="stat-card__value" id="stat-fb">0</div>
+          <div class="stat-card__label">Facebook</div>
+          <span class="stat-card__change stat-card__change--up">↑ Live</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__icon stat-card__icon--ig">📸</div>
+          <div class="stat-card__value" id="stat-ig">0</div>
+          <div class="stat-card__label">Instagram</div>
+          <span class="stat-card__change stat-card__change--up">↑ Live</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__icon stat-card__icon--tt">🎵</div>
+          <div class="stat-card__value" id="stat-tt">0</div>
+          <div class="stat-card__label">TikTok</div>
+          <span class="stat-card__change stat-card__change--up">↑ Live</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__icon stat-card__icon--yt">▶️</div>
+          <div class="stat-card__value" id="stat-yt">0</div>
+          <div class="stat-card__label">YouTube</div>
+          <span class="stat-card__change stat-card__change--up">↑ Live</span>
+        </div>
+      </section>
+
+      <!-- Comment Feed Section -->
+      <section>
+        <div class="section-title">
+          <h3>Najnowsze komentarze</h3>
+          <div class="section-title__controls">
+            <div class="filter-tabs">
+              <button class="filter-tab active" data-platform="all">Wszystkie</button>
+              <button class="filter-tab" data-platform="facebook">Facebook</button>
+              <button class="filter-tab" data-platform="instagram">Instagram</button>
+              <button class="filter-tab" data-platform="tiktok">TikTok</button>
+              <button class="filter-tab" data-platform="youtube">YouTube</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="comment-feed" class="feed">
+          <div class="empty-state">
+            <div class="empty-state__icon">📡</div>
+            <p>Oczekiwanie na komentarze...</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

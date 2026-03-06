@@ -1,0 +1,30 @@
+Colors
+Primary:
+#00FFB0
+Accent:
+#3300FF
+Background:
+#FFFFFF
+Text Primary:
+#414141
+Link:
+#3300FF
+Fonts
+Avenir LT W01 35 Light(body)
+Avenir LT W01 85 Heavy(heading)
+Orig Styrene A Web Regular(unknown)
+Typography
+primary: Avenir LT W01 35 Light
+heading: Avenir LT W01 85 Heavy
+h1: 10px
+h2: 50px
+body: 15px
+Spacing
+Base Unit:
+4
+Border Radius:
+4px
+Personality
+Tone: Modern
+Energy: High
+Audience: businesses seeking creative advertising solutions
